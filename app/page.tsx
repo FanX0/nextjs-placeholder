@@ -12,7 +12,7 @@ export default function Home() {
       <div className="mb-12 border-b pb-6">
         <h1 className="text-3xl font-bold mb-2">Next.js Image Placeholder Guide</h1>
         <p className="text-zinc-600 dark:text-zinc-400">
-          Replicating Olivier Larose's Plaiceholder Implementation
+          Replicating Advanced Plaiceholder Implementation
         </p>
       </div>
 
