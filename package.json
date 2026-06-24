@@ -9,9 +9,13 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@plaiceholder/next": "^3.0.0",
     "next": "16.2.9",
+    "plaiceholder": "^3.0.0",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-intersection-observer": "^10.0.3",
+    "sharp": "^0.35.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
